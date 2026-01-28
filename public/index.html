@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emoji Quiz Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Emoji Quiz</h1>
+            <p class="subtitle">Guess the saying from the emojis!</p>
+        </header>
+
+        <div class="stats-bar">
+            <div class="stat">
+                <span class="stat-label">Score</span>
+                <span class="stat-value" id="score">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Streak</span>
+                <span class="stat-value" id="streak">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Best</span>
+                <span class="stat-value" id="best-streak">0</span>
+            </div>
+        </div>
+
+        <main class="game-area">
+            <div class="puzzle-card" id="puzzle-card">
+                <div class="category-badge" id="category-badge">Loading...</div>
+                <div class="emoji-display" id="emoji-display">
+                    <div class="loading-spinner"></div>
+                </div>
+                <button class="hint-btn" id="hint-btn" disabled>Show Hint</button>
+                <div class="hint-text" id="hint-text"></div>
+            </div>
+
+            <form class="answer-form" id="answer-form">
+                <input
+                    type="text"
+                    id="answer-input"
+                    placeholder="Type your guess here..."
+                    autocomplete="off"
+                    disabled
+                >
+                <button type="submit" id="submit-btn" disabled>Guess</button>
+            </form>
+
+            <div class="result-display" id="result-display"></div>
+
+            <button class="next-btn" id="next-btn" style="display: none;">Next Puzzle</button>
+            <button class="skip-btn" id="skip-btn" disabled>Skip</button>
+        </main>
+
+        <footer>
+            <p>Powered by Claude AI</p>
+        </footer>
+    </div>
+
+    <div class="confetti-container" id="confetti-container"></div>
+
+    <script src="game.js"></script>
+</body>
+</html>

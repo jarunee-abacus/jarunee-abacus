@@ -1,0 +1,17 @@
+{
+  "name": "emoji-quiz-game",
+  "version": "1.0.0",
+  "description": "An endless emoji translation quiz game powered by Claude AI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "express": "^4.18.2"
+  },
+  "keywords": ["emoji", "quiz", "game", "claude", "ai"],
+  "author": "",
+  "license": "MIT"
+}
